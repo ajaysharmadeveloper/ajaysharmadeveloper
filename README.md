@@ -1,8 +1,8 @@
 # Hey, I'm Ajay Kumar Sharma
 
-**AI Systems Architect** | Building autonomous software systems that think & self-correct
+**AI Engineer | AI Agent & RAG Developer (LangGraph) | Python & Node.js Full-Stack | Freelance**
 
-I specialize in multi-agent orchestration, LangGraph, and production-grade AI systems. I help startups and businesses design scalable AI systems using LangGraph, RAG, FastAPI, and modern orchestration patterns.
+I build AI agents, RAG systems and full-stack products with Python and Node.js, and help startups and businesses design scalable AI systems using LangGraph, RAG, FastAPI, and modern orchestration patterns.
 
 Freelancing since July 2026, taking AI products, agents and custom software from idea to production for clients in India and worldwide. Previously **Generative AI Engineer** at AION Soft (Italy, Remote), building Claude-based AI architectures, LangGraph agent orchestration, and RAG pipeline engineering.
 
@@ -73,7 +73,7 @@ Freelancing since July 2026, taking AI products, agents and custom software from
 
 | Role | Company | Period |
 |------|---------|--------|
-| Freelance AI Systems Architect | Self-employed | Jul 2026 — Present |
+| Freelance AI Engineer | Self-employed | Jul 2026 — Present |
 | Generative AI Engineer | AION Soft (Italy, Remote) | Nov 2024 — Jun 2026 |
 | Senior Software Developer | Digiant Media Agency (Dubai, Remote) | Jun 2024 — Oct 2024 |
 | Senior Software Engineer | Owebest Technologies (Jaipur) | Dec 2022 — Jun 2023 |
