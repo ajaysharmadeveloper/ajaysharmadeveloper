@@ -46,6 +46,7 @@ Freelancing since July 2026, taking AI products, agents and custom software from
 |---------|-------------|------|
 | **NirixAI** | AI Learning Assistant — transforms YouTube videos & documents into interactive learning experiences using LangGraph RAG, multi-LLM support, and Pinecone semantic search | [nirixai.com](https://nirixai.com/) |
 | **Nirix Web** | My web design studio. Small business websites at fixed, openly published prices — ₹3,000 to ₹10,000, usually live in about ten working days | [nirixweb.ajaykumarsharma.co.in](https://nirixweb.ajaykumarsharma.co.in) |
+| **Hunterly** | My own sales system software, built on Claude agents and skills. It runs locally from my code, with its dashboard hosted on Vercel | Private |
 | **PiperQL** | Open-source AI agent for querying PostgreSQL databases using plain English with auto-generated charts and Mem0 AI memory | [piperql.vercel.app](https://piperql.vercel.app) |
 | **Tim Edge** | Mechanical trading platform with live trade feeds, AI-powered trade logic, journaling with P&L analytics, and backtesting engine | [traderinmaking.in](https://traderinmaking.in) |
 | **Tim Academy** | Online trading education platform with six proprietary trading frameworks and live Trading Arena | [timacademy.in](https://timacademy.in/) |
@@ -63,7 +64,7 @@ Freelancing since July 2026, taking AI products, agents and custom software from
 ### Numbers
 
 - **7+ Years** building AI & software systems
-- **5 Products** launched and running in production
+- **6 Products** launched and running in production
 - **20+ AI Systems** shipped
 - **5+ Enterprise Clients** served
 
