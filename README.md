@@ -1,8 +1,8 @@
 # Hey, I'm Ajay Kumar Sharma
 
-**AI Engineer | AI Agent & RAG Developer (LangGraph) | Python & Node.js Full-Stack | Freelance**
+**Freelance AI Engineer | 7+ years in software | I build AI agents, RAG systems and MCP servers | Claude**
 
-I build AI agents, RAG systems and full-stack products with Python and Node.js, and help startups and businesses design scalable AI systems using LangGraph, RAG, FastAPI, and modern orchestration patterns.
+I build AI agents, RAG systems and MCP servers with Claude, and help startups and businesses take AI from idea to production in the stack they already use.
 
 Freelancing since July 2026, taking AI products, agents and custom software from idea to production for clients in India and worldwide. Previously **Generative AI Engineer** at AION Soft (Italy, Remote), building Claude-based AI architectures, LangGraph agent orchestration, and RAG pipeline engineering.
 
